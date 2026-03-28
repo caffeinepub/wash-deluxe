@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka+One&family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Brand tokens */
+    --lime: 0.84 0.19 130;
+    --lime-dark: 0.72 0.18 130;
+    --lime-light: 0.93 0.1 130;
+    --navy: 0.22 0.07 255;
+    --navy-mid: 0.3 0.09 255;
+    --red-accent: 0.55 0.22 29;
+    --yellow-brand: 0.88 0.19 98;
+    --green-accent: 0.62 0.155 141;
+    /* Semantic tokens */
+    --background: 0.84 0.19 130;
+    --foreground: 0.12 0.04 255;
+    --card: 1 0 0;
+    --card-foreground: 0.12 0.04 255;
+    --popover: 1 0 0;
+    --popover-foreground: 0.12 0.04 255;
+    --primary: 0.22 0.07 255;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.93 0.1 130;
+    --secondary-foreground: 0.12 0.04 255;
+    --muted: 0.93 0.1 130;
+    --muted-foreground: 0.4 0.04 255;
+    --accent: 0.55 0.22 29;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    --border: 0.22 0.07 255;
+    --input: 0.22 0.07 255;
+    --ring: 0.22 0.07 255;
+    --chart-1: 0.22 0.07 255;
+    --chart-2: 0.55 0.22 29;
+    --chart-3: 0.88 0.19 98;
+    --chart-4: 0.84 0.19 130;
+    --chart-5: 0.62 0.155 141;
+    --sidebar: 0.84 0.19 130;
+    --sidebar-foreground: 0.12 0.04 255;
+    --sidebar-primary: 0.22 0.07 255;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.93 0.1 130;
+    --sidebar-accent-foreground: 0.12 0.04 255;
+    --sidebar-border: 0.22 0.07 255;
+    --sidebar-ring: 0.22 0.07 255;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Poppins", sans-serif;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .font-fredoka {
+    font-family: "Fredoka One", cursive;
+  }
+  .font-dancing {
+    font-family: "Dancing Script", cursive;
+  }
+  .wash-text {
+    font-family: "Fredoka One", cursive;
+    color: oklch(0.88 0.19 98);
+    paint-order: stroke fill;
+  }
+  .deluxe-text {
+    font-family: "Dancing Script", cursive;
+    color: oklch(0.22 0.07 255);
+    font-weight: 700;
+  }
+  .blob-lime {
+    background: radial-gradient(
+      ellipse 130% 110% at 10% 50%,
+      oklch(0.88 0.2 128) 0%,
+      oklch(0.82 0.19 130) 60%,
+      oklch(0.75 0.18 132) 100%
+    );
+  }
+  .card-catalog {
+    background: white;
+    border: 2.5px solid oklch(0.22 0.07 255);
+    border-radius: 1.25rem;
+  }
+}
